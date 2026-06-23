@@ -32,7 +32,7 @@ export default function Home() {
 
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
           {/* Left Text Column */}
-          <div className="lg:col-span-7 flex flex-col items-start gap-6 text-left">
+          <div className="lg:col-span-7 flex flex-col items-start gap-6 text-left relative z-20">
             {/* Tagline Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-cyan/10 border border-accent-cyan/20 text-xs font-semibold text-accent-cyan tracking-wide">
               <span>Android XR Language Learning Concept</span>
@@ -48,25 +48,8 @@ export default function Home() {
             </h1>
 
             <p className="text-base md:text-lg text-text-secondary max-w-xl leading-relaxed">
-              Lenzigo is an Android XR concept for contextual language learning through smart glasses. It helps users understand, practice, and remember useful vocabulary in the real-world situations where they actually need it.
+              Lenzigo is an Android XR concept for contextual language learning through smart glasses — helping users understand, practice, and remember useful vocabulary in real-world situations.
             </p>
-
-            <div className="text-xs text-text-secondary border-l-2 border-accent-indigo/40 pl-3 py-0.5">
-              Initially designed for travelers, expats, and immersion learners navigating foreign-language environments.
-            </div>
-
-            {/* Badges system */}
-            <div className="flex flex-wrap gap-2.5 mt-2">
-              <span className="px-3 py-1 rounded-lg bg-card-dark text-[11px] font-mono text-text-secondary border border-white/5">
-                ✦ Contextual Language Learning
-              </span>
-              <span className="px-3 py-1 rounded-lg bg-card-dark text-[11px] font-mono text-text-secondary border border-white/5">
-                ✦ Memory Reinforcement
-              </span>
-              <span className="px-3 py-1 rounded-lg bg-card-dark text-[11px] font-mono text-text-secondary border border-white/5">
-                ✦ Designed for Project Aura
-              </span>
-            </div>
 
             {/* CTA Actions */}
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mt-4">
@@ -74,7 +57,7 @@ export default function Home() {
                 href="#roadmap"
                 className="px-6 py-3 text-center text-sm font-semibold rounded-full bg-accent-cyan text-bg-dark hover:bg-accent-cyan/90 shadow-lg shadow-accent-cyan/25 transition-all duration-300 transform hover:-translate-y-0.5"
               >
-                Explore Concept Roadmap
+                Explore Concept
               </a>
               <a
                 href="#how-it-works"
@@ -86,10 +69,10 @@ export default function Home() {
           </div>
 
           {/* Right 3D Visual Column */}
-          <div className="lg:col-span-5 w-full flex items-center justify-center">
-            <div className="w-full max-w-md aspect-square relative">
+          <div className="lg:col-span-5 w-full flex items-center justify-center relative z-10">
+            <div className="w-full lg:w-[150%] lg:-ml-[20%] lg:aspect-auto relative flex items-center justify-center overflow-visible lg:scale-130">
               {/* Subtle backglow */}
-              <div className="absolute inset-0 bg-accent-cyan/10 rounded-full blur-[80px] pointer-events-none scale-75 animate-pulse" />
+              <div className="absolute inset-0 bg-accent-cyan/10 rounded-full blur-[100px] pointer-events-none scale-75 animate-pulse" />
               <Hero3D />
             </div>
           </div>
